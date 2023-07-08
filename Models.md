@@ -2,12 +2,17 @@
 
 On this page all models from LLMpy are listed.
 
-## Statistic Models
+## Language generation
+
+### Statistic Models
 * statisticLLM
 * more are comming soon.
 
-## Rekurrent Models
+### Rekurrent Models
 * Models are comming soon. 
 
-## Transformer Models
+### Transformer Models
+* Models are comming soon.
+
+## Analysis
 * Models are comming soon.
