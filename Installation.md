@@ -5,6 +5,8 @@
 To install the package you need: 
 * Python >= ```3.10``` installed
 * Pip >= ```23.0``` installed
+* 64-Bit Operating system
+* at least 32 GB of RAM an 500 GB of HDD or SSD 
 
 ## Install
 
