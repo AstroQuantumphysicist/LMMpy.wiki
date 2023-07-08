@@ -1,6 +1,6 @@
 # Installation
 
-## Requires
+## Requirements
 
 To install the package you need: 
 * Python >= ```3.10``` installed
